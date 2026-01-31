@@ -29,6 +29,7 @@ const pathname = usePathname();
         const LinkIcon = link.icon;
         return (
           <Link
+            key={link.href}
             href={link.href}
             className={`flex items-center gap-3 rounded-md p-3 text-sm font-medium hover:bg-sky-100 hover:text-blue-600 ${
               pathname === link.href
